@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm ElsaHale11408 🐛
 
-<!--
-**ElsaHale11408/ElsaHale11408** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer. Code and coffee.
 
-Here are some ideas to get you started:
+> Good morning! Database engineer · tabletop RPGs & meditation · Python & Django
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+SQL, Haskell, Kotlin, Perl, Java & Kotlin, TypeScript & React.
+
+**What are you working on right now?**
+Exploring side projects; Building my dotfiles; Learning Go and C#.
+
+**Any fun fact?**
+I keep a notebook of error messages.
+
+**What are you interested in?**
+Mostly Python and testing.
+
+**What do you do?**
+I'm a technical writer. Minimal code, maximal vibes. Based in Pakistan.
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
